@@ -1,0 +1,6 @@
+com/mycompany/gestionacademica/domain/Gestionable.class
+com/mycompany/gestionacademica/domain/Persona.class
+com/mycompany/gestionacademica/domain/Profesor.class
+com/mycompany/gestionacademica/domain/Estudiante.class
+com/mycompany/gestionacademica/GestionAcademica.class
+com/mycompany/gestionacademica/domain/Curso.class
